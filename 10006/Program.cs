@@ -103,7 +103,7 @@ namespace _10006
 
         public void Func()
         {
-            this.a.Func();
+            (this.a).Func();
         }
 
         public void IsB()
