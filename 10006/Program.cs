@@ -16,7 +16,7 @@ namespace _10006
             Console.WriteLine(y1.IsEqual(y2));
 
             B y3 = new B();
-            B y4 = new B();
+            A y4 = new B();
             Console.WriteLine(y3.IsEqual(y4));
             Console.WriteLine(y4.IsEqual(y3));
 
